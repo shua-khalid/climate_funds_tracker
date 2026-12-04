@@ -1,7 +1,7 @@
 {
   "funds": {
     "af": {
-      "lastChecked": "2026-12-03",
+      "lastChecked": "2026-12-04",
       "lastChanged": "2026-11-04",
       "changedSinceLastView": false,
       "note": "No change detected on this check.",
@@ -9,8 +9,8 @@
       "sourceUrl": "https://www.adaptation-fund.org/apply-funding/"
     },
     "gcf": {
-      "lastChecked": "2026-12-03",
-      "lastChanged": "2026-12-03",
+      "lastChecked": "2026-12-04",
+      "lastChanged": "2026-12-04",
       "changedSinceLastView": true,
       "checkFailed": false,
       "note": "Page content changed since last check - review for new deadlines or calls.",
@@ -18,18 +18,18 @@
       "sourceUrl": "https://www.greenclimate.fund/access-funding/other-funding-options"
     },
     "cif": {
-      "lastChecked": "2026-12-03",
-      "lastChanged": "2026-12-03",
+      "lastChecked": "2026-12-04",
+      "lastChanged": "2026-12-04",
       "changedSinceLastView": true,
       "checkFailed": false,
       "note": "Page content changed since last check - review for new deadlines or calls.",
-      "latestContent": "CIF Selects Five Inaugural Countries and One Regional Program to Scale Climate Adaptation and Resilience Investments -- Nov 12, 2026",
+      "latestContent": "United Kingdom Backs Climate Investment Funds\u2019 AMPLIFi to Unlock Private Finance for Clean Energy in Developing Countries -- Nov 12, 2026",
       "sourceUrl": "https://www.cif.org/news",
-      "articleUrl": "https://www.cif.org/news/cif-selects-five-inaugural-countries-and-one-regional-program-scale-climate-adaptation-and"
+      "articleUrl": "https://www.cif.org/news/united-kingdom-backs-climate-investment-funds-amplifi-unlock-private-finance-clean-energy"
     },
     "gef": {
-      "lastChecked": "2026-12-03",
-      "lastChanged": "2026-12-03",
+      "lastChecked": "2026-12-04",
+      "lastChanged": "2026-12-04",
       "changedSinceLastView": true,
       "checkFailed": false,
       "note": "Page content changed since last check - review for new deadlines or calls.",
@@ -38,17 +38,17 @@
       "articleUrl": "https://www.thegef.org/newsroom/blog/five-ways-keep-oceans-healthy-farms-fisheries"
     },
     "frld": {
-      "lastChecked": "2026-12-03",
+      "lastChecked": "2026-12-04",
       "lastChanged": "2026-12-03",
-      "changedSinceLastView": true,
+      "changedSinceLastView": false,
       "checkFailed": false,
-      "note": "Page content changed since last check - review for new deadlines or calls.",
+      "note": "No change detected on this check.",
       "latestContent": "November 14, 2026: FRLD and COP31 Presidency urge increased support for loss and damage November 14, 2026 \u00b7 Event COP31: Fostering Availability, Accessibility and Affordability of Loss and Damage Finance The event aims to foster a shared understanding of the FRLD\u2019s",
       "sourceUrl": "https://www.frld.org/"
     },
     "frld_news": {
-      "lastChecked": "2026-12-03",
-      "lastChanged": "2026-12-03",
+      "lastChecked": "2026-12-04",
+      "lastChanged": "2026-12-04",
       "changedSinceLastView": true,
       "checkFailed": false,
       "note": "Page content changed since last check - review for new deadlines or calls.",
@@ -56,7 +56,7 @@
       "sourceUrl": "https://www.frld.org/news"
     },
     "frld_b9": {
-      "lastChecked": "2026-12-03",
+      "lastChecked": "2026-12-04",
       "lastChanged": "2026-11-09",
       "changedSinceLastView": false,
       "checkFailed": false,
