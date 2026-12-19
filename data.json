@@ -1,7 +1,7 @@
 {
   "funds": {
     "af": {
-      "lastChecked": "2026-12-18",
+      "lastChecked": "2026-12-19",
       "lastChanged": "2026-11-04",
       "changedSinceLastView": false,
       "note": "No change detected on this check.",
@@ -9,7 +9,7 @@
       "sourceUrl": "https://www.adaptation-fund.org/apply-funding/"
     },
     "gcf": {
-      "lastChecked": "2026-12-18",
+      "lastChecked": "2026-12-19",
       "lastChanged": "2026-12-07",
       "changedSinceLastView": false,
       "checkFailed": false,
@@ -18,8 +18,8 @@
       "sourceUrl": "https://www.greenclimate.fund/access-funding/other-funding-options"
     },
     "cif": {
-      "lastChecked": "2026-12-18",
-      "lastChanged": "2026-12-18",
+      "lastChecked": "2026-12-19",
+      "lastChanged": "2026-12-19",
       "changedSinceLastView": true,
       "checkFailed": false,
       "note": "Page content changed since last check - review for new deadlines or calls.",
@@ -28,7 +28,7 @@
       "articleUrl": "https://www.cif.org/news/cif-selects-five-inaugural-countries-and-one-regional-program-scale-climate-adaptation-and"
     },
     "gef": {
-      "lastChecked": "2026-12-18",
+      "lastChecked": "2026-12-19",
       "lastChanged": "2026-12-10",
       "changedSinceLastView": false,
       "checkFailed": false,
@@ -38,25 +38,25 @@
       "articleUrl": "https://www.thegef.org/newsroom/feature-stories/indigenous-led-funds-put-human-rights-heart-conservation"
     },
     "frld": {
-      "lastChecked": "2026-12-18",
+      "lastChecked": "2026-12-19",
       "lastChanged": "2026-12-18",
-      "changedSinceLastView": true,
+      "changedSinceLastView": false,
       "checkFailed": false,
-      "note": "Page content changed since last check - review for new deadlines or calls.",
+      "note": "No change detected on this check.",
       "latestContent": "December 17, 2026: FRLD approves first funding requests delivering 83.6 million M A N I L A , P H I L I P P I N E S , 1 7 D E C E M B E R 2 0 2 6 Meeting in Manila for its landmark 10th meeting, the Board of the Fund for responding to Loss and Damage (FRLD) has",
       "sourceUrl": "https://www.frld.org/"
     },
     "frld_news": {
-      "lastChecked": "2026-12-18",
+      "lastChecked": "2026-12-19",
       "lastChanged": "2026-12-18",
-      "changedSinceLastView": true,
+      "changedSinceLastView": false,
       "checkFailed": false,
-      "note": "Page content changed since last check - review for new deadlines or calls.",
+      "note": "No change detected on this check.",
       "latestContent": "December 17, 2026: \u00b7 Manila, Philippines \u00b7 Articles and news FRLD approves first funding requests delivering 83.6 million M A N I L A , P H I L I P P I N E S , 1 7 D E C E M B E R 2 0 2 6 Meeting in Manila for its landmark 10th meeting, the Board of the Fund for",
       "sourceUrl": "https://www.frld.org/news"
     },
     "frld_b9": {
-      "lastChecked": "2026-12-18",
+      "lastChecked": "2026-12-19",
       "lastChanged": "2026-11-09",
       "changedSinceLastView": false,
       "checkFailed": false,
